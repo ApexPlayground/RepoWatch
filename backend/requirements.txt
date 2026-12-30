@@ -1,0 +1,33 @@
+
+
+# API and configuration
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+
+# GitHub integration and credential protection
+httpx
+PyJWT[crypto]
+cryptography
+
+# Database and background jobs
+psycopg[binary,pool]>=3,<4
+redis
+rq
+
+# Email notifications
+resend
+
+# Observability
+opentelemetry-api
+opentelemetry-sdk
+opentelemetry-exporter-otlp-proto-http
+opentelemetry-instrumentation-fastapi
+opentelemetry-instrumentation-httpx
+
+# Development and testing
+pytest
+pytest-asyncio
+ruff
+
